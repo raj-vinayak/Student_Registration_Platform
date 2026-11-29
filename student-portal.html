@@ -1405,6 +1405,37 @@
 #dashboardPage #folderContent {
     width: 100%;
     box-sizing: border-box;
+}/* ===== MOBILE RESPONSIVE FIX ===== */
+
+@media (max-width: 750px) {
+
+    #dashboardPage .dashboard-shell {
+        flex-direction: column !important;
+    }
+
+    #dashboardPage .sidebar {
+        width: 100%;
+        min-width: 0;
+        flex-shrink: 1;
+        padding: 15px;
+        display: block;
+        box-sizing: border-box;
+    }
+
+    #dashboardPage .dashboard-main {
+        width: 100%;
+        min-width: 0;
+        padding: 18px;
+        box-sizing: border-box;
+    }
+
+    #dashboardPage .sidebar .nav-item {
+        display: inline-flex;
+        width: auto;
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
 }
 </style>
 </head>
